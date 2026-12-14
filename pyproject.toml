@@ -1,0 +1,17 @@
+[project]
+name = "opspilot"
+version = "1.0.0"
+description = "RAG and tool-calling agent for business operations"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+
+[tool.ruff.lint.per-file-ignores]
+"app/agent/runner.py" = ["E501"]  # system prompt text

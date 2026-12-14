@@ -1,0 +1,7 @@
+order_id,customer_name,email,phone,sku,quantity,amount_inr,payment_method,status,order_date,delivered_date,city,tracking_id
+1041,Ananya Sharma,ananya@example.com,+91-9000000001,NJ-R103,2,3780,UPI,Delivered,2026-11-20,2026-11-24,Delhi,DLV7730041
+1042,Rohan Mehta,rohan@example.com,+91-9000000002,NJ-E302,1,38000,Card,Dispatched,2026-12-08,,Pune,BLU2210042
+1043,Priya Nair,priya@example.com,+91-9000000003,NJ-N201,1,3490,COD,Out for delivery,2026-12-09,,Kochi,DLV7730043
+1044,Kabir Singh,kabir@example.com,+91-9000000004,NJ-R101,1,64500,Card,Processing,2026-12-12,,Mumbai,
+1045,Sneha Iyer,sneha@example.com,+91-9000000005,NJ-E301,1,2790,UPI,Delivered,2026-11-02,2026-11-06,Chennai,DLV7730045
+1046,Arjun Patel,arjun@example.com,+91-9000000006,NJ-B403,1,168000,EMI,Placed,2026-12-13,,Ahmedabad,

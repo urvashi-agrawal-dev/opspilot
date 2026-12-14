@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.qdrant/
+opspilot.db
+data/outbox.jsonl
+.pytest_cache/
+.qdrant*/
